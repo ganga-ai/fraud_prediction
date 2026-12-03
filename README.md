@@ -1,5 +1,7 @@
 # Banking Fraud Detection
 
+**Live demo:** https://fraudpredictionscore.streamlit.app/
+
 Predicts fraudulent bank transactions from a synthetic Canadian banking dataset (150,000 transactions, about 1% fraud). The project covers the full pipeline: SQL extraction, time-based split, feature engineering, modeling, and evaluation.
 
 ## Approach
