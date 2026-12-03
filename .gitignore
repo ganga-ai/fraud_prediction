@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+fraud_pred_env/
+
+data/*.db
+notneeded/
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
+.vscode/
+*.docx
+requirements.txt
+main.py
