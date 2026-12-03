@@ -1,0 +1,1001 @@
+vendor_id,vendor_name,vendor_category,vendor_type,vendor_city,vendor_country,vendor_lat,vendor_lon
+1,"Rodriguez, Figueroa and Sanchez",Digital Services,Online,Paris,France,48.8566,2.3522
+2,Doyle Ltd,Pharmacy,Physical,Toronto,Canada,43.6532,-79.3832
+3,"Mcclain, Miller and Henderson",Fashion/Apparel,Physical,Toronto,Canada,43.6532,-79.3832
+4,Davis and Sons,Online Retail,Online,Frankfurt,Germany,50.1109,8.6821
+5,"Guzman, Hoffman and Baldwin",Pharmacy,Physical,Toronto,Canada,43.6532,-79.3832
+6,"Gardner, Robinson and Lawrence",Electronics,Online,Vancouver,Canada,49.2827,-123.1207
+7,Blake and Sons,Gas,Physical,Port Harcourt,Nigeria,4.8156,7.0498
+8,"Henderson, Ramirez and Lewis",Home Goods,Physical,Mississauga,Canada,43.589,-79.6441
+9,Garcia-James,Restaurant,Physical,Mississauga,Canada,43.589,-79.6441
+10,Abbott-Munoz,Restaurant,Physical,Mississauga,Canada,43.589,-79.6441
+11,Blair PLC,Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+12,Dudley Group,Online Retail,Online,,Unknown,,
+13,Arnold Ltd,Streaming/Subscription,Online,Winnipeg,Canada,49.8951,-97.1384
+14,McDonald's,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+15,"Mcclure, Ward and Lee",Grocery,Physical,Berlin,Germany,52.52,13.405
+16,Williams and Sons,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+17,Galloway-Wyatt,Travel,Online,Burnaby,Canada,49.2488,-122.9805
+18,James Group,Streaming/Subscription,Online,Miami,United States,25.7617,-80.1918
+19,"Flowers, Martin and Kelly",Grocery,Physical,New York,United States,40.7128,-74.006
+20,"Adams, Zuniga and Wong",Digital Services,Online,Brasilia,Brazil,-15.7939,-47.8828
+21,IKEA,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+22,"Reid, Ferguson and Sanchez",Online Retail,Physical,Vancouver,Canada,49.2827,-123.1207
+23,Gray-Mayo,Streaming/Subscription,Online,Berlin,Germany,52.52,13.405
+24,"Watts, Robinson and Nguyen",Digital Services,Online,Manchester,United Kingdom,53.4808,-2.2426
+25,Perez Inc,Fashion/Apparel,Physical,Vancouver,Canada,49.2827,-123.1207
+26,Morales-Jones,Online Retail,Online,Mumbai,India,19.076,72.8777
+27,"Walter, Edwards and Rios",Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+28,Wilkerson-Day,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+29,Baker and Sons,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+30,Starbucks,Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+31,"Hoffman, Baker and Richards",Online Retail,Online,Winnipeg,Canada,49.8951,-97.1384
+32,"Ross, Robinson and Bright",Digital Services,Online,,Unknown,,
+33,"Snyder, Campos and Callahan",Pharmacy,Physical,Boston,United States,42.3601,-71.0589
+34,Burton Ltd,Digital Services,Online,Edmonton,Canada,53.5461,-113.4938
+35,Carlson-Cruz,Digital Services,Online,Boston,United States,42.3601,-71.0589
+36,"Ferrell, Rice and Maddox",Digital Services,Online,Delhi,India,28.7041,77.1025
+37,Frazier Inc,Digital Services,Online,Regina,Canada,50.4452,-104.6189
+38,"Dyer, Potter and Mack",Gas,Physical,Kyoto,Japan,35.0116,135.7681
+39,Rodriguez-Graham,Online Retail,Online,Ottawa,Canada,45.4215,-75.6972
+40,Smith-Bowen,Gas,Physical,Surrey,Canada,49.1913,-122.849
+41,"Baker, Mason and White",Gas,Physical,Surrey,Canada,49.1913,-122.849
+42,Harrell LLC,Grocery,Physical,Surrey,Canada,49.1913,-122.849
+43,"Romero, Gonzalez and Brooks",Online Retail,Physical,Burnaby,Canada,49.2488,-122.9805
+44,Ryan PLC,Digital Services,Online,Seattle,United States,47.6062,-122.3321
+45,McDonald's,Grocery,Physical,Burnaby,Canada,49.2488,-122.9805
+46,George Group,Grocery,Physical,Los Angeles,United States,34.0522,-118.2437
+47,Rodriguez LLC,Restaurant,Physical,Burnaby,Canada,49.2488,-122.9805
+48,Allen-Allen,Streaming/Subscription,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+49,"Arroyo, Miller and Tucker",Digital Services,Online,Los Angeles,United States,34.0522,-118.2437
+50,Spence PLC,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+51,Apple Store,Travel,Physical,Montreal,Canada,45.5017,-73.5673
+52,Anderson Group,Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+53,"Martin, Rose and Obrien",Online Retail,Online,Shanghai,China,31.2304,121.4737
+54,Hickman Ltd,Online Retail,Online,Chicago,United States,41.8781,-87.6298
+55,"Harris, Collins and Carney",Digital Services,Online,Edmonton,Canada,53.5461,-113.4938
+56,"Brooks, Lam and Hayes",Digital Services,Online,New York,United States,40.7128,-74.006
+57,Walker LLC,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+58,Chapman and Sons,Electronics,Online,Montreal,Canada,45.5017,-73.5673
+59,"Robinson, Jones and Welch",Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+60,Jones Inc,Electronics,Physical,Quebec City,Canada,46.8139,-71.208
+61,Jones-Young,Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+62,"Washington, Ryan and Cummings",Streaming/Subscription,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+63,"Johnston, Sanchez and Kennedy",Digital Services,Online,Manchester,United Kingdom,53.4808,-2.2426
+64,Lee-Davis,Digital Services,Online,Surrey,Canada,49.1913,-122.849
+65,Gomez-Jenkins,Grocery,Physical,Quebec City,Canada,46.8139,-71.208
+66,"Brown, Valdez and Lucas",Gas,Physical,Quebec City,Canada,46.8139,-71.208
+67,Powell LLC,Digital Services,Online,Burnaby,Canada,49.2488,-122.9805
+68,Wright and Sons,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+69,"West, Henderson and Ramirez",Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+70,Baxter Inc,Online Retail,Online,London,United Kingdom,51.5074,-0.1278
+71,Morton-Chase,Online Retail,Online,Surrey,Canada,49.1913,-122.849
+72,Williams PLC,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+73,Novak and Sons,Restaurant,Physical,Calgary,Canada,51.0447,-114.0719
+74,Russell Group,Digital Services,Online,Lagos,Nigeria,6.5244,3.3792
+75,Hancock Inc,Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+76,Gray Group,Gas,Physical,Calgary,Canada,51.0447,-114.0719
+77,Starbucks,Streaming/Subscription,Online,Sydney,Australia,-33.8688,151.2093
+78,House-Glover,Streaming/Subscription,Online,Vancouver,Canada,49.2827,-123.1207
+79,Starbucks,Fashion/Apparel,Physical,Calgary,Canada,51.0447,-114.0719
+80,Henderson-Bernard,Restaurant,Physical,Edmonton,Canada,53.5461,-113.4938
+81,"Stanley, Tucker and Lee",Restaurant,Physical,Edmonton,Canada,53.5461,-113.4938
+82,Novak PLC,Digital Services,Online,Halifax,Canada,44.6488,-63.5752
+83,"Daniels, Adkins and Brown",Digital Services,Online,Mumbai,India,19.076,72.8777
+84,"Woods, Calhoun and Schmidt",Grocery,Physical,Edmonton,Canada,53.5461,-113.4938
+85,Yu Inc,Fashion/Apparel,Online,Boston,United States,42.3601,-71.0589
+86,Jones Inc,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+87,"Hensley, Powell and David",Travel,Physical,Winnipeg,Canada,49.8951,-97.1384
+88,"Sanchez, Wheeler and Harvey",Electronics,Online,Calgary,Canada,51.0447,-114.0719
+89,Sandoval-Cunningham,Travel,Online,Montreal,Canada,45.5017,-73.5673
+90,Donovan-Harris,Grocery,Physical,Winnipeg,Canada,49.8951,-97.1384
+91,"Edwards, Baker and Anderson",Online Retail,Online,Rio de Janeiro,Brazil,-22.9068,-43.1729
+92,"Evans, Stewart and Walton",Grocery,Online,Berlin,Germany,52.52,13.405
+93,Apple Store,Online Retail,Online,,Unknown,,
+94,Smith PLC,Travel,Physical,Shenzhen,China,22.5431,114.0579
+95,"Ferrell, Jones and Lewis",Online Retail,Online,Sydney,Australia,-33.8688,151.2093
+96,Anderson-Bailey,Streaming/Subscription,Online,New York,United States,40.7128,-74.006
+97,Suarez LLC,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+98,Moore-Bass,Fashion/Apparel,Online,Mississauga,Canada,43.589,-79.6441
+99,"Turner, Riggs and Roman",Pharmacy,Physical,Lyon,France,45.764,4.8357
+100,"Smith, Montoya and Evans",Online Retail,Online,Ottawa,Canada,45.4215,-75.6972
+101,"Garcia, Humphrey and Baker",Fashion/Apparel,Physical,Winnipeg,Canada,49.8951,-97.1384
+102,Newton and Sons,Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+103,Campbell-Clark,Fashion/Apparel,Physical,Halifax,Canada,44.6488,-63.5752
+104,Harris-Walters,Fashion/Apparel,Online,Toronto,Canada,43.6532,-79.3832
+105,Wagner-King,Fashion/Apparel,Physical,Halifax,Canada,44.6488,-63.5752
+106,Davis Group,Travel,Online,Calgary,Canada,51.0447,-114.0719
+107,Williams-Cook,Home Goods,Physical,Halifax,Canada,44.6488,-63.5752
+108,Walsh LLC,Restaurant,Physical,Los Angeles,United States,34.0522,-118.2437
+109,Figueroa PLC,Restaurant,Physical,Saskatoon,Canada,52.1332,-106.67
+110,"Patterson, Smith and Jones",Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+111,"Mckee, Gardner and Davenport",Restaurant,Physical,Saskatoon,Canada,52.1332,-106.67
+112,"Tran, Jordan and Williams",Streaming/Subscription,Online,Boston,United States,42.3601,-71.0589
+113,Nolan-Flynn,Streaming/Subscription,Online,Edmonton,Canada,53.5461,-113.4938
+114,IKEA,Online Retail,Online,Sao Paulo,Brazil,-23.5505,-46.6333
+115,Nolan and Sons,Digital Services,Online,Los Angeles,United States,34.0522,-118.2437
+116,"Wright, Garcia and Deleon",Gas,Physical,Saskatoon,Canada,52.1332,-106.67
+117,Uniqlo,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+118,Dickson-Brady,Streaming/Subscription,Online,Port Harcourt,Nigeria,4.8156,7.0498
+119,Hancock and Sons,Pharmacy,Physical,Regina,Canada,50.4452,-104.6189
+120,Johnson-Doyle,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+121,Patton-Jenkins,Digital Services,Online,Calgary,Canada,51.0447,-114.0719
+122,"Shields, Cochran and Adams",Electronics,Online,Mississauga,Canada,43.589,-79.6441
+123,"Rodriguez, Brennan and Garrison",Digital Services,Online,Saskatoon,Canada,52.1332,-106.67
+124,IKEA,Online Retail,Online,Brasilia,Brazil,-15.7939,-47.8828
+125,Apple Store,Digital Services,Online,Bangalore,India,12.9716,77.5946
+126,Gonzalez Group,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+127,Torres-Pope,Travel,Physical,Port Harcourt,Nigeria,4.8156,7.0498
+128,Starbucks,Online Retail,Online,Melbourne,Australia,-37.8136,144.9631
+129,Walker Ltd,Electronics,Physical,Regina,Canada,50.4452,-104.6189
+130,Ross LLC,Streaming/Subscription,Online,Berlin,Germany,52.52,13.405
+131,Rasmussen LLC,Streaming/Subscription,Online,Beijing,China,39.9042,116.4074
+132,May-Ross,Online Retail,Online,Chicago,United States,41.8781,-87.6298
+133,"Rivera, Johnson and Wiley",Digital Services,Online,Seattle,United States,47.6062,-122.3321
+134,White-Estes,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+135,Apple Store,Gas,Physical,Regina,Canada,50.4452,-104.6189
+136,Johnson-Carlson,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+137,Chandler-Edwards,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+138,"Joyce, Wilson and Lam",Electronics,Physical,Moncton,Canada,46.0878,-64.7782
+139,Scott Ltd,Electronics,Physical,Moncton,Canada,46.0878,-64.7782
+140,Smith-Frost,Gas,Physical,Moncton,Canada,46.0878,-64.7782
+141,"Mcdaniel, Bentley and Mclaughlin",Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+142,Diaz Inc,Streaming/Subscription,Online,,Unknown,,
+143,"Mccall, Hanson and Alvarado",Home Goods,Physical,Winnipeg,Canada,49.8951,-97.1384
+144,Cortez LLC,Online Retail,Online,Winnipeg,Canada,49.8951,-97.1384
+145,"Parker, Ortiz and Powell",Online Retail,Online,Kyoto,Japan,35.0116,135.7681
+146,Spencer-Lee,Electronics,Physical,Montreal,Canada,45.5017,-73.5673
+147,"Bentley, Byrd and Orr",Digital Services,Online,Sydney,Australia,-33.8688,151.2093
+148,"Carroll, Sullivan and Bass",Digital Services,Online,Boston,United States,42.3601,-71.0589
+149,Mitchell-Jordan,Travel,Physical,Quebec City,Canada,46.8139,-71.208
+150,"Lawson, Morris and Ramos",Grocery,Online,Saskatoon,Canada,52.1332,-106.67
+151,"Lewis, Kennedy and Santana",Online Retail,Online,Kyoto,Japan,35.0116,135.7681
+152,"Jackson, Miller and Robertson",Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+153,"Harvey, Davis and Crane",Home Goods,Physical,Calgary,Canada,51.0447,-114.0719
+154,Chambers and Sons,Grocery,Physical,Burnaby,Canada,49.2488,-122.9805
+155,Hernandez Inc,Fashion/Apparel,Physical,Edmonton,Canada,53.5461,-113.4938
+156,Riggs PLC,Streaming/Subscription,Online,Los Angeles,United States,34.0522,-118.2437
+157,Gibson Ltd,Digital Services,Physical,Toronto,Canada,43.6532,-79.3832
+158,"Lee, Horton and Snyder",Online Retail,Online,Lagos,Nigeria,6.5244,3.3792
+159,Hernandez Ltd,Online Retail,Online,Halifax,Canada,44.6488,-63.5752
+160,Stafford Inc,Digital Services,Online,Calgary,Canada,51.0447,-114.0719
+161,Robinson-Brock,Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+162,"Holmes, Williams and Wright",Grocery,Physical,Kyoto,Japan,35.0116,135.7681
+163,Bryant Group,Pharmacy,Physical,Calgary,Canada,51.0447,-114.0719
+164,"Schmidt, Hansen and Stewart",Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+165,Starbucks,Online Retail,Online,Ottawa,Canada,45.4215,-75.6972
+166,Salazar-Ball,Grocery,Physical,Mississauga,Canada,43.589,-79.6441
+167,"Simmons, Meadows and Griffin",Fashion/Apparel,Online,Ottawa,Canada,45.4215,-75.6972
+168,Manning Group,Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+169,Green-Wright,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+170,"Ramirez, Strickland and Washington",Electronics,Physical,Vancouver,Canada,49.2827,-123.1207
+171,Hill Inc,Travel,Physical,Miami,United States,25.7617,-80.1918
+172,"Mitchell, Nelson and Flores",Electronics,Online,Montreal,Canada,45.5017,-73.5673
+173,"Miller, Hernandez and Reyes",Grocery,Physical,Mississauga,Canada,43.589,-79.6441
+174,Mccarthy Inc,Fashion/Apparel,Online,Lagos,Nigeria,6.5244,3.3792
+175,Russell-Daniels,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+176,Brown-Wall,Gas,Physical,Ottawa,Canada,45.4215,-75.6972
+177,Stein-Silva,Electronics,Online,Toronto,Canada,43.6532,-79.3832
+178,"Smith, Gilmore and Johnston",Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+179,Smith-Bell,Travel,Online,Lyon,France,45.764,4.8357
+180,Castaneda-Ashley,Restaurant,Physical,Beijing,China,39.9042,116.4074
+181,Medina-Navarro,Digital Services,Online,Halifax,Canada,44.6488,-63.5752
+182,"Hurst, Freeman and Nelson",Digital Services,Online,Boston,United States,42.3601,-71.0589
+183,Johnson-Rogers,Travel,Online,New York,United States,40.7128,-74.006
+184,"Yates, Ramsey and Pittman",Electronics,Online,Kyoto,Japan,35.0116,135.7681
+185,Uniqlo,Travel,Physical,Toronto,Canada,43.6532,-79.3832
+186,Hooper PLC,Restaurant,Physical,Quebec City,Canada,46.8139,-71.208
+187,Uniqlo,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+188,Meadows PLC,Travel,Physical,Toronto,Canada,43.6532,-79.3832
+189,Apple Store,Home Goods,Physical,Chicago,United States,41.8781,-87.6298
+190,"Alvarado, Miller and Patterson",Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+191,IKEA,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+192,White-Green,Online Retail,Online,Regina,Canada,50.4452,-104.6189
+193,Lewis-Murphy,Streaming/Subscription,Online,Quebec City,Canada,46.8139,-71.208
+194,Ramirez-Bean,Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+195,King-Miller,Travel,Online,London,United Kingdom,51.5074,-0.1278
+196,Curry Inc,Restaurant,Physical,Regina,Canada,50.4452,-104.6189
+197,Walker-Jones,Online Retail,Online,Halifax,Canada,44.6488,-63.5752
+198,"Williams, Johnson and Wright",Streaming/Subscription,Online,Lyon,France,45.764,4.8357
+199,Howell and Sons,Grocery,Physical,Guangzhou,China,23.1291,113.2644
+200,Wells Inc,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+201,"Gould, Marshall and Scott",Gas,Physical,Surrey,Canada,49.1913,-122.849
+202,Jackson-Lawson,Streaming/Subscription,Online,,Unknown,,
+203,"Higgins, Strickland and Martin",Digital Services,Online,Surrey,Canada,49.1913,-122.849
+204,Rodriguez-Johnson,Online Retail,Online,Boston,United States,42.3601,-71.0589
+205,IKEA,Streaming/Subscription,Online,Calgary,Canada,51.0447,-114.0719
+206,McDonald's,Grocery,Physical,Edinburgh,United Kingdom,55.9533,-3.1883
+207,Johnston-Odonnell,Fashion/Apparel,Online,New York,United States,40.7128,-74.006
+208,Sanders-Espinoza,Fashion/Apparel,Online,Chicago,United States,41.8781,-87.6298
+209,Vargas Ltd,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+210,Garcia LLC,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+211,"Burke, Martinez and Riggs",Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+212,Reed Group,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+213,"Wood, Hunter and Peterson",Fashion/Apparel,Physical,Montreal,Canada,45.5017,-73.5673
+214,Short-Garcia,Online Retail,Online,Quebec City,Canada,46.8139,-71.208
+215,Reid-Poole,Electronics,Physical,Calgary,Canada,51.0447,-114.0719
+216,IKEA,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+217,"Hernandez, Thompson and Boyd",Online Retail,Online,Los Angeles,United States,34.0522,-118.2437
+218,"Nelson, Morton and Medina",Travel,Online,Beijing,China,39.9042,116.4074
+219,Marshall-Petersen,Streaming/Subscription,Online,Berlin,Germany,52.52,13.405
+220,"Adams, Christian and Rivas",Fashion/Apparel,Online,Seattle,United States,47.6062,-122.3321
+221,Ramirez Group,Streaming/Subscription,Online,Winnipeg,Canada,49.8951,-97.1384
+222,Christensen PLC,Online Retail,Physical,Toronto,Canada,43.6532,-79.3832
+223,"Barnett, Rogers and Snyder",Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+224,White-Lewis,Fashion/Apparel,Physical,Calgary,Canada,51.0447,-114.0719
+225,Peterson-Beard,Digital Services,Online,Burnaby,Canada,49.2488,-122.9805
+226,"Beard, Peters and Black",Digital Services,Online,Frankfurt,Germany,50.1109,8.6821
+227,Miller Ltd,Home Goods,Physical,Munich,Germany,48.1351,11.582
+228,Freeman-Chang,Electronics,Online,Toronto,Canada,43.6532,-79.3832
+229,"Alvarez, Joseph and West",Digital Services,Online,Brisbane,Australia,-27.4698,153.0251
+230,Davis and Sons,Digital Services,Online,Melbourne,Australia,-37.8136,144.9631
+231,Holt-Torres,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+232,Starbucks,Grocery,Physical,Saskatoon,Canada,52.1332,-106.67
+233,"Wood, Tran and Cooper",Streaming/Subscription,Online,Mississauga,Canada,43.589,-79.6441
+234,"Pierce, Bell and Chavez",Grocery,Physical,Regina,Canada,50.4452,-104.6189
+235,King-Martinez,Electronics,Online,Frankfurt,Germany,50.1109,8.6821
+236,Stewart Ltd,Restaurant,Physical,Halifax,Canada,44.6488,-63.5752
+237,"Tapia, Vaughn and Lee",Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+238,"Washington, Hardy and Bray",Home Goods,Physical,Vancouver,Canada,49.2827,-123.1207
+239,"Carlson, Hooper and Wall",Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+240,Perez-White,Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+241,Uniqlo,Online Retail,Online,Manchester,United Kingdom,53.4808,-2.2426
+242,Erickson and Sons,Digital Services,Online,Moncton,Canada,46.0878,-64.7782
+243,Williams-Brown,Grocery,Online,Toronto,Canada,43.6532,-79.3832
+244,Terry-Martinez,Fashion/Apparel,Physical,Winnipeg,Canada,49.8951,-97.1384
+245,Garcia-Smith,Gas,Physical,Montreal,Canada,45.5017,-73.5673
+246,Harrison-Alexander,Fashion/Apparel,Online,Munich,Germany,48.1351,11.582
+247,Sheppard LLC,Electronics,Physical,Quebec City,Canada,46.8139,-71.208
+248,苹果专卖店,Digital Services,Online,Shenzhen,China,22.5431,114.0579
+249,Wilson-Jones,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+250,Jones-Soto,Gas,Physical,Quebec City,Canada,46.8139,-71.208
+251,Hernandez PLC,Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+252,Miller-Wright,Grocery,Physical,Ottawa,Canada,45.4215,-75.6972
+253,"Duran, Obrien and Gibbs",Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+254,Rowe Group,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+255,Kerr-Evans,Digital Services,Online,Berlin,Germany,52.52,13.405
+256,"Branch, Torres and Oliver",Travel,Online,Calgary,Canada,51.0447,-114.0719
+257,"Choi, Garcia and Farmer",Home Goods,Online,Kyoto,Japan,35.0116,135.7681
+258,"Clark, Guerrero and Moore",Streaming/Subscription,Online,Moncton,Canada,46.0878,-64.7782
+259,Arnold and Sons,Travel,Physical,Surrey,Canada,49.1913,-122.849
+260,Ortiz Ltd,Electronics,Online,Osaka,Japan,34.6937,135.5023
+261,"Harrison, Johnson and Roberts",Gas,Physical,Winnipeg,Canada,49.8951,-97.1384
+262,Warner-Gibson,Restaurant,Online,Abuja,Nigeria,9.0765,7.3986
+263,"Hall, Baker and Moody",Online Retail,Online,Kyoto,Japan,35.0116,135.7681
+264,McDonald's,Electronics,Physical,Ottawa,Canada,45.4215,-75.6972
+265,"Guerrero, Peck and Coleman",Streaming/Subscription,Online,Surrey,Canada,49.1913,-122.849
+266,"Walker, Hernandez and Baker",Online Retail,Online,Ottawa,Canada,45.4215,-75.6972
+267,Jones and Sons,Online Retail,Online,Seattle,United States,47.6062,-122.3321
+268,Larson-Holloway,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+269,Gonzales-Harrison,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+270,Lyons-Bender,Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+271,"Fernandez, Kim and George",Travel,Physical,Montreal,Canada,45.5017,-73.5673
+272,Navarro-Munoz,Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+273,Davis Ltd,Grocery,Physical,Ottawa,Canada,45.4215,-75.6972
+274,"Matthews, Smith and Hubbard",Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+275,Johnston-Hines,Grocery,Physical,Calgary,Canada,51.0447,-114.0719
+276,Ruiz Ltd,Electronics,Physical,Surrey,Canada,49.1913,-122.849
+277,Moon-White,Travel,Online,Boston,United States,42.3601,-71.0589
+278,"Graham, Olsen and Costa",Digital Services,Physical,Ottawa,Canada,45.4215,-75.6972
+279,Bailey-Cook,Fashion/Apparel,Physical,Montreal,Canada,45.5017,-73.5673
+280,"Garcia, Martin and Jenkins",Online Retail,Physical,Montreal,Canada,45.5017,-73.5673
+281,Roberts-Landry,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+282,"Johnson, Miller and King",Digital Services,Online,Port Harcourt,Nigeria,4.8156,7.0498
+283,Cordova Group,Streaming/Subscription,Online,Abuja,Nigeria,9.0765,7.3986
+284,"Bryan, Smith and Booth",Restaurant,Physical,Abuja,Nigeria,9.0765,7.3986
+285,Gutierrez-Lopez,Digital Services,Online,Seattle,United States,47.6062,-122.3321
+286,Dean-Jimenez,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+287,Wolf-Harris,Restaurant,Physical,Surrey,Canada,49.1913,-122.849
+288,"Anderson, Roberts and Gilmore",Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+289,Martinez-Dudley,Electronics,Online,Winnipeg,Canada,49.8951,-97.1384
+290,"Lloyd, Mckinney and Collins",Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+291,Tran Inc,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+292,Gay Inc,Digital Services,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+293,Valentine-Holland,Electronics,Physical,Montreal,Canada,45.5017,-73.5673
+294,Jimenez Ltd,Digital Services,Online,,Unknown,,
+295,Hicks-Hill,Grocery,Physical,Mumbai,India,19.076,72.8777
+296,Baird-Sanchez,Gas,Physical,Lagos,Nigeria,6.5244,3.3792
+297,"Thomas, Lee and Greene",Electronics,Online,Montreal,Canada,45.5017,-73.5673
+298,"Suarez, Shields and Hill",Digital Services,Online,Los Angeles,United States,34.0522,-118.2437
+299,Morgan-French,Digital Services,Online,Boston,United States,42.3601,-71.0589
+300,Hoover-Campbell,Online Retail,Online,London,United Kingdom,51.5074,-0.1278
+301,Monroe-Carpenter,Grocery,Physical,Edmonton,Canada,53.5461,-113.4938
+302,"Burns, Hernandez and Ryan",Digital Services,Online,Edmonton,Canada,53.5461,-113.4938
+303,Cook-Hines,Online Retail,Physical,Calgary,Canada,51.0447,-114.0719
+304,Gibson-Morris,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+305,Pollard and Sons,Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+306,"Reyes, Chase and Jenkins",Online Retail,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+307,Garner-Thornton,Online Retail,Online,Burnaby,Canada,49.2488,-122.9805
+308,Hughes-Alvarado,Travel,Physical,Burnaby,Canada,49.2488,-122.9805
+309,"Pollard, Simpson and Johnson",Gas,Physical,Bangalore,India,12.9716,77.5946
+310,"Sanford, Rivera and Garcia",Restaurant,Physical,Vancouver,Canada,49.2827,-123.1207
+311,Garcia-Lozano,Fashion/Apparel,Online,Manchester,United Kingdom,53.4808,-2.2426
+312,Bowen Group,Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+313,"Booker, Jones and Harrington",Online Retail,Online,Quebec City,Canada,46.8139,-71.208
+314,Morgan-Schwartz,Streaming/Subscription,Online,Edmonton,Canada,53.5461,-113.4938
+315,"Miller, Murphy and Craig",Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+316,Uniqlo,Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+317,"James, Stewart and Higgins",Online Retail,Online,Halifax,Canada,44.6488,-63.5752
+318,Brennan-Johnson,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+319,Young Ltd,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+320,Bright-Francis,Digital Services,Physical,Toronto,Canada,43.6532,-79.3832
+321,IKEA,Digital Services,Online,Mississauga,Canada,43.589,-79.6441
+322,Good-Hodges,Electronics,Physical,Regina,Canada,50.4452,-104.6189
+323,"Brennan, Wallace and Benson",Travel,Physical,Boston,United States,42.3601,-71.0589
+324,Williams Inc,Travel,Physical,Tokyo,Japan,35.6762,139.6503
+325,Howard-Jordan,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+326,Schmidt PLC,Online Retail,Online,New York,United States,40.7128,-74.006
+327,"Sparks, Jackson and Miller",Digital Services,Online,Guangzhou,China,23.1291,113.2644
+328,IKEA,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+329,Apple Store,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+330,Harvey-Allen,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+331,"Thomas, Murray and King",Fashion/Apparel,Online,Burnaby,Canada,49.2488,-122.9805
+332,Estrada-Nolan,Online Retail,Online,Manchester,United Kingdom,53.4808,-2.2426
+333,Santana-Byrd,Online Retail,Online,,Unknown,,
+334,Jones LLC,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+335,"Evans, Hayden and Vaughn",Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+336,Bruce-Gonzalez,Online Retail,Online,Lyon,France,45.764,4.8357
+337,Castaneda-Rodriguez,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+338,Armstrong-Andrews,Streaming/Subscription,Online,Vancouver,Canada,49.2827,-123.1207
+339,"Phillips, Spence and Barrett",Online Retail,Online,,Unknown,,
+340,Smith-Grimes,Streaming/Subscription,Online,Tokyo,Japan,35.6762,139.6503
+341,"Beltran, Lozano and Mcgee",Travel,Physical,Toronto,Canada,43.6532,-79.3832
+342,Parsons-Hall,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+343,Robinson-Lee,Streaming/Subscription,Online,Mississauga,Canada,43.589,-79.6441
+344,Byrd-Le,Online Retail,Online,Berlin,Germany,52.52,13.405
+345,"Becker, Taylor and Davis",Fashion/Apparel,Physical,Edinburgh,United Kingdom,55.9533,-3.1883
+346,"Lucas, Parker and Alexander",Streaming/Subscription,Online,Guangzhou,China,23.1291,113.2644
+347,"Diaz, Anderson and Browning",Fashion/Apparel,Physical,Calgary,Canada,51.0447,-114.0719
+348,Burgess-Thompson,Pharmacy,Physical,Quebec City,Canada,46.8139,-71.208
+349,Buchanan LLC,Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+350,"Shaw, Nelson and Martin",Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+351,Coffey-Phillips,Travel,Online,Winnipeg,Canada,49.8951,-97.1384
+352,Brock-Mcdonald,Streaming/Subscription,Online,Seattle,United States,47.6062,-122.3321
+353,Taylor and Sons,Travel,Online,New York,United States,40.7128,-74.006
+354,"Ramsey, Whitney and Coffey",Travel,Physical,Mississauga,Canada,43.589,-79.6441
+355,"Diaz, Gibbs and Smith",Digital Services,Online,Port Harcourt,Nigeria,4.8156,7.0498
+356,"Martinez, Richardson and Curry",Streaming/Subscription,Online,Burnaby,Canada,49.2488,-122.9805
+357,Richards-Carson,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+358,Rodriguez-Hall,Fashion/Apparel,Online,Melbourne,Australia,-37.8136,144.9631
+359,Harvey PLC,Travel,Physical,Montreal,Canada,45.5017,-73.5673
+360,Herman-Walker,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+361,Reid Group,Gas,Physical,Halifax,Canada,44.6488,-63.5752
+362,"Turner, Ortiz and Taylor",Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+363,Torres Group,Restaurant,Physical,Edmonton,Canada,53.5461,-113.4938
+364,Davis PLC,Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+365,Starbucks,Grocery,Physical,Ottawa,Canada,45.4215,-75.6972
+366,Price LLC,Pharmacy,Physical,Boston,United States,42.3601,-71.0589
+367,"Avery, Horton and Fernandez",Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+368,"Newton, Moore and Perry",Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+369,Bass PLC,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+370,Crosby-Ramirez,Online Retail,Online,Shenzhen,China,22.5431,114.0579
+371,Starbucks,Digital Services,Online,Melbourne,Australia,-37.8136,144.9631
+372,Apple Store,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+373,"Wood, Ramos and Sampson",Gas,Physical,Montreal,Canada,45.5017,-73.5673
+374,Garcia-Jennings,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+375,"Winters, Newman and Brown",Streaming/Subscription,Online,Lyon,France,45.764,4.8357
+376,Lopez-Martinez,Electronics,Physical,Manchester,United Kingdom,53.4808,-2.2426
+377,Davis-Lewis,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+378,"Harper, Smith and Buchanan",Online Retail,Online,Lagos,Nigeria,6.5244,3.3792
+379,Zhang PLC,Digital Services,Online,Delhi,India,28.7041,77.1025
+380,Jones PLC,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+381,Willis and Sons,Home Goods,Online,Shenzhen,China,22.5431,114.0579
+382,Schroeder-Kramer,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+383,"Smith, Garrison and Thomas",Travel,Physical,Vancouver,Canada,49.2827,-123.1207
+384,Fernandez and Sons,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+385,Guerrero Inc,Pharmacy,Physical,Burnaby,Canada,49.2488,-122.9805
+386,Smith and Sons,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+387,"Morris, Thompson and Williams",Restaurant,Physical,Edmonton,Canada,53.5461,-113.4938
+388,"Fisher, Wilson and Brown",Digital Services,Online,Munich,Germany,48.1351,11.582
+389,Strickland-Palmer,Online Retail,Online,Regina,Canada,50.4452,-104.6189
+390,Hayes and Sons,Grocery,Online,Montreal,Canada,45.5017,-73.5673
+391,"Williams, Logan and Camacho",Restaurant,Physical,Edmonton,Canada,53.5461,-113.4938
+392,"Turner, Schneider and Johnson",Gas,Physical,Toronto,Canada,43.6532,-79.3832
+393,Boone-Simmons,Grocery,Physical,Winnipeg,Canada,49.8951,-97.1384
+394,Henry Group,Online Retail,Online,Halifax,Canada,44.6488,-63.5752
+395,Lam LLC,Online Retail,Online,Bangalore,India,12.9716,77.5946
+396,"Hernandez, Martinez and Weber",Online Retail,Online,Seattle,United States,47.6062,-122.3321
+397,"Kelley, Nguyen and Vang",Gas,Physical,Toronto,Canada,43.6532,-79.3832
+398,"Phillips, Wagner and Jordan",Streaming/Subscription,Online,Manchester,United Kingdom,53.4808,-2.2426
+399,"Wilson, Pena and Rich",Online Retail,Online,Kyoto,Japan,35.0116,135.7681
+400,"Le, Lewis and Hayes",Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+401,Gutierrez Group,Gas,Physical,Montreal,Canada,45.5017,-73.5673
+402,Perry-Davis,Digital Services,Online,Tokyo,Japan,35.6762,139.6503
+403,Edwards-Scott,Gas,Physical,Calgary,Canada,51.0447,-114.0719
+404,Mcdaniel Group,Online Retail,Online,Bangalore,India,12.9716,77.5946
+405,Davis Inc,Gas,Physical,Vancouver,Canada,49.2827,-123.1207
+406,Reynolds Ltd,Fashion/Apparel,Physical,Calgary,Canada,51.0447,-114.0719
+407,"Watson, Anderson and Brown",Digital Services,Online,Los Angeles,United States,34.0522,-118.2437
+408,"Hoffman, Santiago and Jenkins",Restaurant,Physical,Quebec City,Canada,46.8139,-71.208
+409,"Pugh, Henderson and Moon",Electronics,Physical,Ottawa,Canada,45.4215,-75.6972
+410,Schmitt PLC,Grocery,Physical,Calgary,Canada,51.0447,-114.0719
+411,Bell-Lane,Digital Services,Online,Ottawa,Canada,45.4215,-75.6972
+412,Moore Group,Travel,Physical,Montreal,Canada,45.5017,-73.5673
+413,Boone LLC,Home Goods,Physical,Winnipeg,Canada,49.8951,-97.1384
+414,"Richardson, Farmer and Andrews",Online Retail,Online,Kyoto,Japan,35.0116,135.7681
+415,Starbucks,Online Retail,Physical,Toronto,Canada,43.6532,-79.3832
+416,Bruce-Villegas,Online Retail,Online,Abuja,Nigeria,9.0765,7.3986
+417,Starbucks,Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+418,"Austin, Day and Johnson",Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+419,"Gallegos, Adams and White",Gas,Physical,Boston,United States,42.3601,-71.0589
+420,"Farmer, Dorsey and Bell",Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+421,Kane PLC,Digital Services,Online,Bangalore,India,12.9716,77.5946
+422,"Morales, Thomas and Schultz",Online Retail,Online,Beijing,China,39.9042,116.4074
+423,Davis PLC,Online Retail,Online,London,United Kingdom,51.5074,-0.1278
+424,Bennett Group,Digital Services,Online,,Unknown,,
+425,Moore-Collins,Restaurant,Physical,Vancouver,Canada,49.2827,-123.1207
+426,Frank-Bradley,Travel,Physical,Ottawa,Canada,45.4215,-75.6972
+427,Ware and Sons,Travel,Online,Delhi,India,28.7041,77.1025
+428,Webster Inc,Online Retail,Online,Mumbai,India,19.076,72.8777
+429,"Miller, Ramos and Coleman",Electronics,Physical,Montreal,Canada,45.5017,-73.5673
+430,"Ramos, Nelson and Fischer",Fashion/Apparel,Physical,Moncton,Canada,46.0878,-64.7782
+431,Reed Inc,Fashion/Apparel,Physical,Miami,United States,25.7617,-80.1918
+432,Gregory-Watkins,Travel,Physical,Toronto,Canada,43.6532,-79.3832
+433,"Estrada, Williams and Foster",Electronics,Online,Toronto,Canada,43.6532,-79.3832
+434,"Brown, Harris and Dougherty",Gas,Physical,Vancouver,Canada,49.2827,-123.1207
+435,Duran LLC,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+436,Wilson-Jimenez,Grocery,Physical,Osaka,Japan,34.6937,135.5023
+437,Thompson-James,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+438,"Hall, Hansen and Barnett",Restaurant,Physical,Vancouver,Canada,49.2827,-123.1207
+439,Jones-Hensley,Online Retail,Online,New York,United States,40.7128,-74.006
+440,Graham Group,Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+441,Atkins PLC,Home Goods,Online,Osaka,Japan,34.6937,135.5023
+442,Berry-Mckinney,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+443,Roberts-Sullivan,Streaming/Subscription,Online,Edmonton,Canada,53.5461,-113.4938
+444,Jackson-Meza,Online Retail,Online,Bangalore,India,12.9716,77.5946
+445,Collier-Gillespie,Fashion/Apparel,Online,Halifax,Canada,44.6488,-63.5752
+446,Kim Inc,Gas,Physical,Guangzhou,China,23.1291,113.2644
+447,Graham Group,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+448,"Miller, Harrell and Reese",Online Retail,Online,Burnaby,Canada,49.2488,-122.9805
+449,Cook and Sons,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+450,Dixon Inc,Pharmacy,Physical,Montreal,Canada,45.5017,-73.5673
+451,"Hicks, Bullock and Bailey",Digital Services,Online,Quebec City,Canada,46.8139,-71.208
+452,"Mullen, Brewer and Hernandez",Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+453,Thomas and Sons,Online Retail,Physical,Toronto,Canada,43.6532,-79.3832
+454,Morrison Ltd,Digital Services,Online,Abuja,Nigeria,9.0765,7.3986
+455,Thompson Ltd,Home Goods,Physical,Vancouver,Canada,49.2827,-123.1207
+456,Marshall-Elliott,Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+457,"Cole, Glass and Cunningham",Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+458,"Downs, Morris and Maddox",Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+459,Hernandez-Jones,Home Goods,Physical,Brasilia,Brazil,-15.7939,-47.8828
+460,Welch-Hogan,Electronics,Physical,Guangzhou,China,23.1291,113.2644
+461,"Brown, Romero and Collins",Online Retail,Online,Lagos,Nigeria,6.5244,3.3792
+462,Johnson-Wood,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+463,Jones-Lin,Online Retail,Online,Quebec City,Canada,46.8139,-71.208
+464,Gilbert PLC,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+465,Ford-Spencer,Online Retail,Online,Tokyo,Japan,35.6762,139.6503
+466,"Huang, Cole and Pacheco",Streaming/Subscription,Online,Bangalore,India,12.9716,77.5946
+467,"Lopez, Jacobs and Mason",Digital Services,Online,Seattle,United States,47.6062,-122.3321
+468,Hayes LLC,Fashion/Apparel,Physical,Toronto,Canada,43.6532,-79.3832
+469,"Miller, Lucas and Williams",Digital Services,Online,Burnaby,Canada,49.2488,-122.9805
+470,"Kim, Gonzales and Mills",Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+471,Cox LLC,Pharmacy,Physical,Quebec City,Canada,46.8139,-71.208
+472,Ortiz-Morgan,Online Retail,Physical,Calgary,Canada,51.0447,-114.0719
+473,"Williams, Mccoy and Cook",Grocery,Physical,Mississauga,Canada,43.589,-79.6441
+474,Davis-Gregory,Grocery,Physical,Ottawa,Canada,45.4215,-75.6972
+475,King-York,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+476,"Marks, Cook and Aguilar",Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+477,Rangel LLC,Fashion/Apparel,Physical,Guangzhou,China,23.1291,113.2644
+478,"Hale, Myers and Larson",Gas,Physical,Winnipeg,Canada,49.8951,-97.1384
+479,Collins Group,Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+480,"Conner, Li and Santiago",Electronics,Online,Miami,United States,25.7617,-80.1918
+481,"Osborn, Gaines and Davis",Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+482,"Henderson, Cox and Cox",Grocery,Physical,Tokyo,Japan,35.6762,139.6503
+483,Bean LLC,Restaurant,Physical,Burnaby,Canada,49.2488,-122.9805
+484,Lee-Cooke,Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+485,Jones Inc,Grocery,Online,,Unknown,,
+486,"Wise, Conley and Stephenson",Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+487,Stanley PLC,Travel,Online,Montreal,Canada,45.5017,-73.5673
+488,Harper and Sons,Digital Services,Online,Beijing,China,39.9042,116.4074
+489,IKEA,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+490,White Ltd,Electronics,Online,Surrey,Canada,49.1913,-122.849
+491,"Lamb, Martin and Kim",Grocery,Physical,Edmonton,Canada,53.5461,-113.4938
+492,Diaz-Ball,Fashion/Apparel,Online,Toronto,Canada,43.6532,-79.3832
+493,Bishop-Goodwin,Digital Services,Physical,Quebec City,Canada,46.8139,-71.208
+494,IKEA,Gas,Physical,Montreal,Canada,45.5017,-73.5673
+495,Young-Allen,Online Retail,Online,New York,United States,40.7128,-74.006
+496,Mckee-Lee,Restaurant,Physical,Saskatoon,Canada,52.1332,-106.67
+497,"Valentine, Joyce and Murray",Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+498,Strickland-Shaw,Gas,Physical,Mississauga,Canada,43.589,-79.6441
+499,Burch-Montoya,Electronics,Online,Quebec City,Canada,46.8139,-71.208
+500,"Taylor, Wright and Davidson",Online Retail,Online,Quebec City,Canada,46.8139,-71.208
+501,Spencer-Garcia,Streaming/Subscription,Online,Guangzhou,China,23.1291,113.2644
+502,"Rosales, Mitchell and Hines",Electronics,Online,Marseille,France,43.2965,5.3698
+503,Cole-Palmer,Online Retail,Online,Ottawa,Canada,45.4215,-75.6972
+504,Uniqlo,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+505,Davis-Lozano,Online Retail,Online,Los Angeles,United States,34.0522,-118.2437
+506,Wilkerson-Arias,Grocery,Physical,Ottawa,Canada,45.4215,-75.6972
+507,Brown-Shaw,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+508,Hughes Inc,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+509,Walker-Flores,Electronics,Physical,Quebec City,Canada,46.8139,-71.208
+510,Combs Ltd,Grocery,Physical,Bangalore,India,12.9716,77.5946
+511,Moody-Taylor,Travel,Online,Burnaby,Canada,49.2488,-122.9805
+512,Lowery-Kennedy,Home Goods,Online,Quebec City,Canada,46.8139,-71.208
+513,Blake Group,Online Retail,Physical,Ottawa,Canada,45.4215,-75.6972
+514,Gilbert-Bullock,Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+515,Scott and Sons,Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+516,McDonald's,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+517,"Bentley, Lynch and Henderson",Streaming/Subscription,Online,Boston,United States,42.3601,-71.0589
+518,Young-Martinez,Online Retail,Online,Surrey,Canada,49.1913,-122.849
+519,Barnes PLC,Online Retail,Online,Chicago,United States,41.8781,-87.6298
+520,Brown-Copeland,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+521,Carlson-Smith,Restaurant,Physical,Quebec City,Canada,46.8139,-71.208
+522,"Andrews, Higgins and Carter",Digital Services,Online,Chicago,United States,41.8781,-87.6298
+523,Mendez and Sons,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+524,"Butler, Beck and Miller",Digital Services,Online,Edmonton,Canada,53.5461,-113.4938
+525,Jones-Fox,Streaming/Subscription,Online,Burnaby,Canada,49.2488,-122.9805
+526,"Hartman, Romero and Smith",Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+527,Williams-Hughes,Online Retail,Online,Paris,France,48.8566,2.3522
+528,King-Smith,Fashion/Apparel,Online,Paris,France,48.8566,2.3522
+529,Cooper Ltd,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+530,"Fuller, Ingram and Moss",Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+531,Anderson-Bell,Digital Services,Online,Brasilia,Brazil,-15.7939,-47.8828
+532,Li-Thompson,Fashion/Apparel,Physical,Vancouver,Canada,49.2827,-123.1207
+533,"Marshall, Dominguez and Welch",Streaming/Subscription,Online,Ottawa,Canada,45.4215,-75.6972
+534,Brown Group,Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+535,Carter Inc,Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+536,Blackwell LLC,Electronics,Physical,Guangzhou,China,23.1291,113.2644
+537,Robertson-Hays,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+538,"Kennedy, Johnson and Lucas",Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+539,McDonald's,Travel,Online,Toronto,Canada,43.6532,-79.3832
+540,Kelly-Norman,Electronics,Online,,Unknown,,
+541,"Rivera, Martinez and Richardson",Fashion/Apparel,Online,Lyon,France,45.764,4.8357
+542,Paul-Kline,Grocery,Physical,Burnaby,Canada,49.2488,-122.9805
+543,Morgan-Lopez,Streaming/Subscription,Online,Seattle,United States,47.6062,-122.3321
+544,"Jimenez, Glass and Stone",Online Retail,Online,Lagos,Nigeria,6.5244,3.3792
+545,Acosta Inc,Online Retail,Online,Lagos,Nigeria,6.5244,3.3792
+546,Morrison-Short,Restaurant,Physical,Vancouver,Canada,49.2827,-123.1207
+547,"Carter, Garcia and Murphy",Online Retail,Online,Boston,United States,42.3601,-71.0589
+548,Parker-Morrison,Streaming/Subscription,Online,Brisbane,Australia,-27.4698,153.0251
+549,Jackson-Wallace,Online Retail,Online,Ottawa,Canada,45.4215,-75.6972
+550,Uniqlo,Fashion/Apparel,Physical,Calgary,Canada,51.0447,-114.0719
+551,Williams-Berg,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+552,Starbucks,Digital Services,Online,Berlin,Germany,52.52,13.405
+553,Mendez-Graham,Travel,Physical,Ottawa,Canada,45.4215,-75.6972
+554,"Whitney, Gould and Jones",Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+555,"Sullivan, Palmer and Brady",Fashion/Apparel,Online,Ottawa,Canada,45.4215,-75.6972
+556,Cisneros and Sons,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+557,"Gregory, Kim and Martinez",Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+558,Osborne LLC,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+559,Reyes-Bradley,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+560,"Hernandez, Cole and Watson",Electronics,Physical,Ottawa,Canada,45.4215,-75.6972
+561,Hines-Berry,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+562,"Richardson, Edwards and Ramirez",Travel,Online,Melbourne,Australia,-37.8136,144.9631
+563,Johnson and Sons,Online Retail,Online,Melbourne,Australia,-37.8136,144.9631
+564,Holmes-Mcintyre,Digital Services,Online,Burnaby,Canada,49.2488,-122.9805
+565,Green LLC,Online Retail,Online,Manchester,United Kingdom,53.4808,-2.2426
+566,"Griffin, Davies and Mitchell",Online Retail,Online,Manchester,United Kingdom,53.4808,-2.2426
+567,Gonzalez-Taylor,Streaming/Subscription,Online,Burnaby,Canada,49.2488,-122.9805
+568,Hayes Ltd,Fashion/Apparel,Online,Surrey,Canada,49.1913,-122.849
+569,Osborn-Cochran,Online Retail,Online,Brisbane,Australia,-27.4698,153.0251
+570,Contreras-Mckinney,Online Retail,Online,Berlin,Germany,52.52,13.405
+571,"Daniels, Vance and York",Restaurant,Physical,London,United Kingdom,51.5074,-0.1278
+572,"Mckinney, Graves and Thompson",Digital Services,Online,Saskatoon,Canada,52.1332,-106.67
+573,Hicks-Martinez,Digital Services,Online,London,United Kingdom,51.5074,-0.1278
+574,Conner and Sons,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+575,Johnson-Spencer,Restaurant,Physical,Quebec City,Canada,46.8139,-71.208
+576,Mcdonald-Bird,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+577,Salazar Inc,Grocery,Physical,Winnipeg,Canada,49.8951,-97.1384
+578,Parker Ltd,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+579,"Mendoza, Jenkins and Ortiz",Digital Services,Online,Osaka,Japan,34.6937,135.5023
+580,"Jones, Compton and Day",Electronics,Online,Vancouver,Canada,49.2827,-123.1207
+581,Owens-Holmes,Online Retail,Online,Guangzhou,China,23.1291,113.2644
+582,Humphrey PLC,Gas,Physical,Munich,Germany,48.1351,11.582
+583,"Matthews, Saunders and Anderson",Travel,Online,New York,United States,40.7128,-74.006
+584,"Bartlett, Brown and Martinez",Grocery,Physical,Calgary,Canada,51.0447,-114.0719
+585,Torres and Sons,Electronics,Physical,Ottawa,Canada,45.4215,-75.6972
+586,Donovan-Perez,Digital Services,Online,Melbourne,Australia,-37.8136,144.9631
+587,"Jacobson, Singleton and King",Streaming/Subscription,Online,Ottawa,Canada,45.4215,-75.6972
+588,"Huber, Hill and Weber",Fashion/Apparel,Online,Shenzhen,China,22.5431,114.0579
+589,"Ferguson, Shaw and Jackson",Gas,Physical,Vancouver,Canada,49.2827,-123.1207
+590,"Moore, Hopkins and Le",Online Retail,Online,Quebec City,Canada,46.8139,-71.208
+591,"Morgan, Bradshaw and Williams",Fashion/Apparel,Physical,Halifax,Canada,44.6488,-63.5752
+592,Miller Ltd,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+593,"Baker, Clark and Armstrong",Streaming/Subscription,Online,Regina,Canada,50.4452,-104.6189
+594,"Fowler, Jimenez and Burton",Home Goods,Online,Munich,Germany,48.1351,11.582
+595,May-Turner,Gas,Physical,Montreal,Canada,45.5017,-73.5673
+596,Ballard Ltd,Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+597,Evans-Jones,Gas,Physical,Calgary,Canada,51.0447,-114.0719
+598,Moore Group,Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+599,Marshall-Peterson,Digital Services,Online,Marseille,France,43.2965,5.3698
+600,Edwards Ltd,Digital Services,Online,Calgary,Canada,51.0447,-114.0719
+601,Gross-Valencia,Restaurant,Physical,Calgary,Canada,51.0447,-114.0719
+602,Anderson-Wood,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+603,"Rodriguez, Allen and Martinez",Grocery,Physical,Mumbai,India,19.076,72.8777
+604,Wright-Davis,Grocery,Physical,Calgary,Canada,51.0447,-114.0719
+605,Dougherty-Lin,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+606,Wright-Grimes,Digital Services,Online,Shanghai,China,31.2304,121.4737
+607,McDonald's,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+608,IKEA,Electronics,Online,Montreal,Canada,45.5017,-73.5673
+609,Li PLC,Gas,Physical,Boston,United States,42.3601,-71.0589
+610,"Edwards, Hines and Jimenez",Fashion/Apparel,Physical,Vancouver,Canada,49.2827,-123.1207
+611,"Owens, Koch and Jimenez",Electronics,Physical,Calgary,Canada,51.0447,-114.0719
+612,Landry PLC,Streaming/Subscription,Online,Saskatoon,Canada,52.1332,-106.67
+613,Levy-Lewis,Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+614,Williams-Campbell,Gas,Physical,Montreal,Canada,45.5017,-73.5673
+615,"Khan, Pena and Ruiz",Restaurant,Online,Vancouver,Canada,49.2827,-123.1207
+616,"Smith, Rodriguez and Anderson",Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+617,Luna-Gallagher,Digital Services,Online,Lagos,Nigeria,6.5244,3.3792
+618,Williams-Williams,Streaming/Subscription,Online,Miami,United States,25.7617,-80.1918
+619,"Lee, Tran and Jones",Restaurant,Physical,Vancouver,Canada,49.2827,-123.1207
+620,IKEA,Fashion/Apparel,Online,Toronto,Canada,43.6532,-79.3832
+621,McDonald's,Restaurant,Physical,Lagos,Nigeria,6.5244,3.3792
+622,"Cole, Pierce and Bryan",Online Retail,Online,Shanghai,China,31.2304,121.4737
+623,"Becker, Wilson and Hester",Grocery,Online,Paris,France,48.8566,2.3522
+624,Brooks-Hatfield,Fashion/Apparel,Physical,Montreal,Canada,45.5017,-73.5673
+625,"Mcmillan, Fischer and Gonzalez",Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+626,"Morales, Williams and Williams",Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+627,"Cook, Wells and Bryant",Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+628,"Barry, Taylor and Velazquez",Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+629,Martin-Ewing,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+630,"Kirby, Wheeler and Romero",Fashion/Apparel,Physical,Toronto,Canada,43.6532,-79.3832
+631,"Patel, Erickson and Evans",Grocery,Physical,Brisbane,Australia,-27.4698,153.0251
+632,Richardson Ltd,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+633,Whitney PLC,Gas,Physical,Mississauga,Canada,43.589,-79.6441
+634,Robles-Swanson,Online Retail,Online,New York,United States,40.7128,-74.006
+635,"Soto, Carlson and Baker",Streaming/Subscription,Online,New York,United States,40.7128,-74.006
+636,"Patton, Parsons and Lane",Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+637,"Williams, Castillo and Warren",Online Retail,Online,,Unknown,,
+638,"Harvey, Randall and Hernandez",Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+639,"Allen, Armstrong and Graves",Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+640,Smith LLC,Restaurant,Physical,Quebec City,Canada,46.8139,-71.208
+641,McDonald's,Fashion/Apparel,Physical,Montreal,Canada,45.5017,-73.5673
+642,Hernandez-Vaughn,Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+643,Shaw-Carr,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+644,Salas-Fitzgerald,Pharmacy,Physical,Quebec City,Canada,46.8139,-71.208
+645,Thornton PLC,Fashion/Apparel,Online,London,United Kingdom,51.5074,-0.1278
+646,Hoffman Ltd,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+647,Fox-Edwards,Fashion/Apparel,Online,Montreal,Canada,45.5017,-73.5673
+648,Stevens PLC,Restaurant,Physical,Ottawa,Canada,45.4215,-75.6972
+649,Payne-Lowe,Electronics,Physical,Winnipeg,Canada,49.8951,-97.1384
+650,"Becker, Lara and Baker",Digital Services,Online,Boston,United States,42.3601,-71.0589
+651,Lee-Wright,Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+652,"Evans, David and Hendrix",Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+653,Bush-Vaughn,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+654,Stewart-Bailey,Streaming/Subscription,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+655,"Hill, Martinez and Rhodes",Digital Services,Online,Chicago,United States,41.8781,-87.6298
+656,Huang-Foster,Online Retail,Online,Paris,France,48.8566,2.3522
+657,Blevins-Ballard,Online Retail,Online,Munich,Germany,48.1351,11.582
+658,Williams-Moses,Gas,Physical,Vancouver,Canada,49.2827,-123.1207
+659,Reed Group,Streaming/Subscription,Online,Vancouver,Canada,49.2827,-123.1207
+660,"Scott, Mendoza and Harris",Grocery,Physical,Brisbane,Australia,-27.4698,153.0251
+661,"Nelson, Hoffman and Nelson",Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+662,Gilbert PLC,Online Retail,Online,Berlin,Germany,52.52,13.405
+663,Sanchez Ltd,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+664,"Perez, Hall and Garcia",Home Goods,Physical,Toronto,Canada,43.6532,-79.3832
+665,Love-Garcia,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+666,Smith PLC,Travel,Physical,Winnipeg,Canada,49.8951,-97.1384
+667,Russell Group,Digital Services,Physical,Ottawa,Canada,45.4215,-75.6972
+668,Santos-Avila,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+669,Morris-Brewer,Travel,Online,Edmonton,Canada,53.5461,-113.4938
+670,Pearson and Sons,Digital Services,Online,Ottawa,Canada,45.4215,-75.6972
+671,"Rodgers, Jefferson and Johnson",Streaming/Subscription,Online,London,United Kingdom,51.5074,-0.1278
+672,Butler and Sons,Restaurant,Physical,Munich,Germany,48.1351,11.582
+673,Osborn Group,Travel,Online,Ottawa,Canada,45.4215,-75.6972
+674,Lopez-Curry,Streaming/Subscription,Online,Chicago,United States,41.8781,-87.6298
+675,Mcdowell-Smith,Electronics,Physical,Ottawa,Canada,45.4215,-75.6972
+676,"Morrison, Hebert and Rogers",Online Retail,Online,Miami,United States,25.7617,-80.1918
+677,Hays-Daniels,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+678,Small-Anderson,Travel,Physical,Calgary,Canada,51.0447,-114.0719
+679,"Mcdonald, Lee and Rodriguez",Travel,Physical,Calgary,Canada,51.0447,-114.0719
+680,Simon Ltd,Gas,Physical,Regina,Canada,50.4452,-104.6189
+681,Higgins-Smith,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+682,Gibbs-Bradley,Fashion/Apparel,Online,Toronto,Canada,43.6532,-79.3832
+683,Thompson Ltd,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+684,IKEA,Travel,Physical,Surrey,Canada,49.1913,-122.849
+685,Wilcox-Robertson,Home Goods,Online,Boston,United States,42.3601,-71.0589
+686,Morales Inc,Streaming/Subscription,Online,Saskatoon,Canada,52.1332,-106.67
+687,Holden Group,Grocery,Physical,Ottawa,Canada,45.4215,-75.6972
+688,Boyle-Smith,Gas,Physical,Ottawa,Canada,45.4215,-75.6972
+689,Young-Molina,Gas,Physical,Vancouver,Canada,49.2827,-123.1207
+690,Turner-Sharp,Fashion/Apparel,Online,Montreal,Canada,45.5017,-73.5673
+691,Green LLC,Online Retail,Online,,Unknown,,
+692,"Young, Contreras and Marshall",Pharmacy,Physical,Moncton,Canada,46.0878,-64.7782
+693,Sullivan PLC,Electronics,Physical,Calgary,Canada,51.0447,-114.0719
+694,"Carrillo, Vaughn and Fowler",Pharmacy,Physical,Vancouver,Canada,49.2827,-123.1207
+695,Richardson-Walker,Online Retail,Online,Tokyo,Japan,35.6762,139.6503
+696,Mendoza Group,Digital Services,Online,Port Harcourt,Nigeria,4.8156,7.0498
+697,"Zhang, Brooks and Miles",Grocery,Physical,Edmonton,Canada,53.5461,-113.4938
+698,Todd-Pham,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+699,Gill Ltd,Grocery,Physical,Surrey,Canada,49.1913,-122.849
+700,"Marks, Miller and Griffin",Restaurant,Physical,Osaka,Japan,34.6937,135.5023
+701,"Cox, Stark and Rodriguez",Electronics,Online,Montreal,Canada,45.5017,-73.5673
+702,"Leach, Harris and Herrera",Electronics,Physical,Vancouver,Canada,49.2827,-123.1207
+703,Murphy PLC,Digital Services,Online,Sydney,Australia,-33.8688,151.2093
+704,Wilson-Harris,Digital Services,Online,Munich,Germany,48.1351,11.582
+705,"Burns, Nolan and Griffin",Streaming/Subscription,Online,Sao Paulo,Brazil,-23.5505,-46.6333
+706,Chavez PLC,Online Retail,Online,Boston,United States,42.3601,-71.0589
+707,Bryant-Brown,Digital Services,Online,Paris,France,48.8566,2.3522
+708,Chambers-Parker,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+709,Foster Inc,Streaming/Subscription,Online,Vancouver,Canada,49.2827,-123.1207
+710,"Robinson, Jones and Henderson",Fashion/Apparel,Physical,Toronto,Canada,43.6532,-79.3832
+711,"Brown, Mcknight and Michael",Digital Services,Online,Delhi,India,28.7041,77.1025
+712,Andersen Group,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+713,Mitchell and Sons,Restaurant,Physical,Mississauga,Canada,43.589,-79.6441
+714,Cannon Ltd,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+715,"Stuart, Brooks and Vance",Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+716,Kane-Knox,Home Goods,Online,Edmonton,Canada,53.5461,-113.4938
+717,Miller-Brandt,Fashion/Apparel,Physical,Shanghai,China,31.2304,121.4737
+718,"Anderson, Dalton and Wilson",Grocery,Physical,Delhi,India,28.7041,77.1025
+719,"Long, Anderson and Irwin",Digital Services,Online,Quebec City,Canada,46.8139,-71.208
+720,IKEA,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+721,Avila LLC,Home Goods,Physical,Edinburgh,United Kingdom,55.9533,-3.1883
+722,Nunez-Stephens,Travel,Physical,Marseille,France,43.2965,5.3698
+723,"Gray, Hall and Murray",Fashion/Apparel,Physical,Mississauga,Canada,43.589,-79.6441
+724,Hill Ltd,Fashion/Apparel,Physical,Abuja,Nigeria,9.0765,7.3986
+725,Johnson Ltd,Grocery,Physical,Quebec City,Canada,46.8139,-71.208
+726,McDonald's,Streaming/Subscription,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+727,Mendez-Mayer,Electronics,Online,Montreal,Canada,45.5017,-73.5673
+728,Allen Inc,Travel,Physical,Ottawa,Canada,45.4215,-75.6972
+729,Wheeler Group,Electronics,Online,Toronto,Canada,43.6532,-79.3832
+730,"Powers, Brennan and Sanchez",Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+731,Morales and Sons,Online Retail,Online,Burnaby,Canada,49.2488,-122.9805
+732,"Robinson, Shields and Brown",Online Retail,Online,Manchester,United Kingdom,53.4808,-2.2426
+733,"Holder, Young and Hendricks",Pharmacy,Physical,Vancouver,Canada,49.2827,-123.1207
+734,"Flores, Harper and Chambers",Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+735,Young-Walter,Pharmacy,Physical,Vancouver,Canada,49.2827,-123.1207
+736,"Boyd, Gutierrez and Hill",Online Retail,Online,Winnipeg,Canada,49.8951,-97.1384
+737,"Fry, Hobbs and Buck",Online Retail,Online,Regina,Canada,50.4452,-104.6189
+738,"Shelton, Peters and Williams",Fashion/Apparel,Online,Burnaby,Canada,49.2488,-122.9805
+739,David-Powers,Digital Services,Online,Abuja,Nigeria,9.0765,7.3986
+740,Starbucks,Electronics,Online,Lyon,France,45.764,4.8357
+741,"Flores, Butler and Hernandez",Streaming/Subscription,Physical,Chicago,United States,41.8781,-87.6298
+742,White-Medina,Travel,Physical,Toronto,Canada,43.6532,-79.3832
+743,Atkinson LLC,Travel,Online,New York,United States,40.7128,-74.006
+744,"Thomas, Ford and Brown",Digital Services,Online,Ottawa,Canada,45.4215,-75.6972
+745,Faulkner-Grant,Travel,Online,Edmonton,Canada,53.5461,-113.4938
+746,Price LLC,Digital Services,Online,Shanghai,China,31.2304,121.4737
+747,Rivera Inc,Grocery,Physical,Mississauga,Canada,43.589,-79.6441
+748,Boone-Davis,Travel,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+749,"Calderon, Williams and Bennett",Fashion/Apparel,Physical,Toronto,Canada,43.6532,-79.3832
+750,"Morrison, Russo and Lopez",Grocery,Physical,Calgary,Canada,51.0447,-114.0719
+751,"Ramsey, Hansen and Mendoza",Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+752,Turner-Stout,Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+753,Giles Ltd,Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+754,Burgess Group,Digital Services,Online,Boston,United States,42.3601,-71.0589
+755,Dominguez Ltd,Online Retail,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+756,Sanders and Sons,Digital Services,Online,New York,United States,40.7128,-74.006
+757,"Morris, Campbell and Owens",Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+758,"Howard, Green and Hunt",Digital Services,Online,Port Harcourt,Nigeria,4.8156,7.0498
+759,Owens-Lang,Online Retail,Online,Regina,Canada,50.4452,-104.6189
+760,"Harrison, Franco and Rocha",Streaming/Subscription,Online,Chicago,United States,41.8781,-87.6298
+761,Edwards-Williams,Online Retail,Online,,Unknown,,
+762,Figueroa Inc,Digital Services,Online,Ottawa,Canada,45.4215,-75.6972
+763,Tran-Silva,Travel,Physical,Montreal,Canada,45.5017,-73.5673
+764,"Butler, Hernandez and Rivera",Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+765,苹果专卖店,Online Retail,Online,Guangzhou,China,23.1291,113.2644
+766,Hudson-Sanchez,Digital Services,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+767,"Pena, Cohen and Scott",Electronics,Online,Halifax,Canada,44.6488,-63.5752
+768,Levy-May,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+769,Murray-Oconnor,Electronics,Physical,Mississauga,Canada,43.589,-79.6441
+770,Jackson-Cortez,Travel,Physical,Toronto,Canada,43.6532,-79.3832
+771,White-Preston,Grocery,Physical,Calgary,Canada,51.0447,-114.0719
+772,"Bernard, Warren and Combs",Restaurant,Physical,Halifax,Canada,44.6488,-63.5752
+773,Landry Ltd,Travel,Online,Montreal,Canada,45.5017,-73.5673
+774,Duran Group,Grocery,Physical,Ottawa,Canada,45.4215,-75.6972
+775,Kirby and Sons,Electronics,Online,Osaka,Japan,34.6937,135.5023
+776,Mann Inc,Streaming/Subscription,Online,Calgary,Canada,51.0447,-114.0719
+777,Wagner LLC,Fashion/Apparel,Physical,Kyoto,Japan,35.0116,135.7681
+778,Williamson Ltd,Fashion/Apparel,Online,Port Harcourt,Nigeria,4.8156,7.0498
+779,"Durham, Hopkins and Smith",Fashion/Apparel,Physical,Ottawa,Canada,45.4215,-75.6972
+780,"Arnold, Smith and Moreno",Gas,Physical,Burnaby,Canada,49.2488,-122.9805
+781,Nichols-Mitchell,Electronics,Physical,Burnaby,Canada,49.2488,-122.9805
+782,IKEA,Online Retail,Online,Lagos,Nigeria,6.5244,3.3792
+783,"Li, Craig and Drake",Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+784,Apple Store,Electronics,Physical,Montreal,Canada,45.5017,-73.5673
+785,Rodriguez Inc,Travel,Online,Montreal,Canada,45.5017,-73.5673
+786,"Hernandez, Lee and Fox",Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+787,Adams-Sanders,Travel,Online,Winnipeg,Canada,49.8951,-97.1384
+788,Chung-Stevens,Streaming/Subscription,Online,Bangalore,India,12.9716,77.5946
+789,Branch and Sons,Electronics,Online,Surrey,Canada,49.1913,-122.849
+790,Sutton-Abbott,Fashion/Apparel,Online,Surrey,Canada,49.1913,-122.849
+791,Starbucks,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+792,"Frey, Santos and Johnson",Digital Services,Online,Miami,United States,25.7617,-80.1918
+793,Gray-Tran,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+794,Walsh Ltd,Restaurant,Physical,Surrey,Canada,49.1913,-122.849
+795,Miller Group,Restaurant,Physical,Toronto,Canada,43.6532,-79.3832
+796,"Mueller, Knight and Hodge",Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+797,Jacobson Inc,Fashion/Apparel,Physical,Calgary,Canada,51.0447,-114.0719
+798,Lewis Ltd,Online Retail,Physical,Calgary,Canada,51.0447,-114.0719
+799,"Alvarez, Williams and Jones",Fashion/Apparel,Online,New York,United States,40.7128,-74.006
+800,Lam-Elliott,Travel,Physical,Toronto,Canada,43.6532,-79.3832
+801,White LLC,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+802,Ali PLC,Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+803,Goodwin Ltd,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+804,Uniqlo,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+805,Hickman-Evans,Streaming/Subscription,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+806,"Allen, Davenport and Price",Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+807,"Rivera, Campos and Taylor",Electronics,Online,Winnipeg,Canada,49.8951,-97.1384
+808,"Ramsey, Mason and Mccann",Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+809,Davis and Sons,Restaurant,Physical,Quebec City,Canada,46.8139,-71.208
+810,Peterson PLC,Travel,Physical,Sao Paulo,Brazil,-23.5505,-46.6333
+811,"Sanders, Ayala and Johnson",Restaurant,Physical,Mississauga,Canada,43.589,-79.6441
+812,McDonald's,Online Retail,Online,Seattle,United States,47.6062,-122.3321
+813,Bowers-Hayes,Electronics,Online,Paris,France,48.8566,2.3522
+814,Kelly Group,Travel,Online,Calgary,Canada,51.0447,-114.0719
+815,Lopez-Willis,Streaming/Subscription,Online,Mississauga,Canada,43.589,-79.6441
+816,Uniqlo,Travel,Online,,Unknown,,
+817,Miller-Montgomery,Online Retail,Online,Los Angeles,United States,34.0522,-118.2437
+818,Marquez Inc,Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+819,Moore-Dawson,Online Retail,Online,Port Harcourt,Nigeria,4.8156,7.0498
+820,"Moore, Price and Ward",Fashion/Apparel,Physical,Chicago,United States,41.8781,-87.6298
+821,Smith LLC,Grocery,Online,Seattle,United States,47.6062,-122.3321
+822,Ward-Nelson,Online Retail,Online,Quebec City,Canada,46.8139,-71.208
+823,Uniqlo,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+824,Miller Group,Travel,Online,Saskatoon,Canada,52.1332,-106.67
+825,Hawkins-Hunt,Home Goods,Physical,Calgary,Canada,51.0447,-114.0719
+826,Uniqlo,Fashion/Apparel,Online,Lagos,Nigeria,6.5244,3.3792
+827,Johnson LLC,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+828,"Davis, George and Nguyen",Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+829,Smith-Gutierrez,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+830,Hardy PLC,Digital Services,Online,Shanghai,China,31.2304,121.4737
+831,Armstrong and Sons,Digital Services,Online,Chicago,United States,41.8781,-87.6298
+832,"James, Taylor and Turner",Online Retail,Online,Delhi,India,28.7041,77.1025
+833,Thomas-Jackson,Restaurant,Physical,Saskatoon,Canada,52.1332,-106.67
+834,Fisher-Washington,Fashion/Apparel,Physical,Winnipeg,Canada,49.8951,-97.1384
+835,Ward and Sons,Digital Services,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+836,"Weber, Wheeler and Gonzalez",Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+837,Taylor Inc,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+838,Cook-Oliver,Digital Services,Online,Mississauga,Canada,43.589,-79.6441
+839,Alexander-Jordan,Digital Services,Online,Ottawa,Canada,45.4215,-75.6972
+840,"Mccann, Taylor and Flores",Fashion/Apparel,Online,Halifax,Canada,44.6488,-63.5752
+841,"Harris, Edwards and Oconnell",Digital Services,Online,Brisbane,Australia,-27.4698,153.0251
+842,Carter-Neal,Digital Services,Online,Bangalore,India,12.9716,77.5946
+843,Faulkner-Casey,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+844,Bennett-Velasquez,Digital Services,Online,Abuja,Nigeria,9.0765,7.3986
+845,Diaz-Frederick,Online Retail,Online,Mississauga,Canada,43.589,-79.6441
+846,Vargas PLC,Fashion/Apparel,Online,New York,United States,40.7128,-74.006
+847,Maldonado PLC,Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+848,Benton Group,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+849,"Clark, Salinas and Guerra",Restaurant,Physical,New York,United States,40.7128,-74.006
+850,Fuentes Group,Digital Services,Online,Mumbai,India,19.076,72.8777
+851,"Porter, Schultz and Allen",Online Retail,Online,Rio de Janeiro,Brazil,-22.9068,-43.1729
+852,"Moore, Henderson and Bennett",Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+853,Ewing-Mendoza,Digital Services,Online,Osaka,Japan,34.6937,135.5023
+854,Ferguson-Mclean,Online Retail,Online,Shanghai,China,31.2304,121.4737
+855,"Barnes, Johnson and Schmitt",Digital Services,Online,Shenzhen,China,22.5431,114.0579
+856,"Woodard, Herrera and Little",Pharmacy,Physical,Burnaby,Canada,49.2488,-122.9805
+857,Rodriguez and Sons,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+858,"Ortega, Jackson and Salazar",Online Retail,Online,London,United Kingdom,51.5074,-0.1278
+859,"Terrell, Byrd and Ross",Grocery,Physical,Shanghai,China,31.2304,121.4737
+860,Sheppard-Jordan,Streaming/Subscription,Online,Edmonton,Canada,53.5461,-113.4938
+861,Garcia and Sons,Restaurant,Physical,Surrey,Canada,49.1913,-122.849
+862,McDonald's,Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+863,"Burgess, Grant and Watts",Streaming/Subscription,Online,Shanghai,China,31.2304,121.4737
+864,Griffin Group,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+865,Barton-Chapman,Gas,Physical,Surrey,Canada,49.1913,-122.849
+866,"Hernandez, Cuevas and Webb",Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+867,Perry-Nixon,Electronics,Physical,Toronto,Canada,43.6532,-79.3832
+868,Guerra Ltd,Grocery,Online,Seattle,United States,47.6062,-122.3321
+869,Bailey LLC,Electronics,Online,Chicago,United States,41.8781,-87.6298
+870,Mueller-Boyd,Fashion/Apparel,Online,Toronto,Canada,43.6532,-79.3832
+871,Alvarez-Kim,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+872,"Chavez, Jones and Williams",Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+873,"Wilson, Sweeney and Wong",Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+874,"Marsh, Spears and Yang",Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+875,Starbucks,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+876,"Thompson, Moore and Castro",Pharmacy,Physical,Moncton,Canada,46.0878,-64.7782
+877,Hall-Sullivan,Digital Services,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+878,Lopez Ltd,Streaming/Subscription,Online,Montreal,Canada,45.5017,-73.5673
+879,Foster-Mclaughlin,Digital Services,Online,Paris,France,48.8566,2.3522
+880,Cole Group,Online Retail,Online,Lyon,France,45.764,4.8357
+881,Apple Store,Grocery,Physical,Mississauga,Canada,43.589,-79.6441
+882,Smith-Lewis,Fashion/Apparel,Physical,Montreal,Canada,45.5017,-73.5673
+883,Goodwin-Stokes,Online Retail,Online,Surrey,Canada,49.1913,-122.849
+884,Ray PLC,Digital Services,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+885,Diaz and Sons,Digital Services,Online,Manchester,United Kingdom,53.4808,-2.2426
+886,Wilson-Lambert,Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+887,Rose-Fowler,Streaming/Subscription,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+888,"Price, Long and Wilson",Digital Services,Online,Osaka,Japan,34.6937,135.5023
+889,Bruce-Williamson,Online Retail,Online,Guangzhou,China,23.1291,113.2644
+890,"Mccarthy, Evans and Mendez",Streaming/Subscription,Online,Shanghai,China,31.2304,121.4737
+891,Powers LLC,Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+892,Allen Inc,Gas,Physical,Vancouver,Canada,49.2827,-123.1207
+893,Brooks and Sons,Online Retail,Online,Melbourne,Australia,-37.8136,144.9631
+894,"Price, Carlson and Andrews",Grocery,Physical,Frankfurt,Germany,50.1109,8.6821
+895,Lopez-Reid,Travel,Online,Quebec City,Canada,46.8139,-71.208
+896,"Ellison, Arias and Thompson",Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+897,Burns and Sons,Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+898,Edwards Group,Digital Services,Online,Montreal,Canada,45.5017,-73.5673
+899,"Brown, Howard and Smith",Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+900,Lee Group,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+901,"Wagner, Simpson and Cohen",Streaming/Subscription,Online,Manchester,United Kingdom,53.4808,-2.2426
+902,Mckinney-Wallace,Gas,Physical,Mississauga,Canada,43.589,-79.6441
+903,Miller Inc,Fashion/Apparel,Physical,Edmonton,Canada,53.5461,-113.4938
+904,Carter LLC,Streaming/Subscription,Online,Osaka,Japan,34.6937,135.5023
+905,Medina and Sons,Fashion/Apparel,Physical,Montreal,Canada,45.5017,-73.5673
+906,Cunningham-Barton,Digital Services,Online,Kyoto,Japan,35.0116,135.7681
+907,Uniqlo,Fashion/Apparel,Physical,Quebec City,Canada,46.8139,-71.208
+908,Dunn-Wilson,Pharmacy,Physical,Melbourne,Australia,-37.8136,144.9631
+909,Adams PLC,Online Retail,Physical,Halifax,Canada,44.6488,-63.5752
+910,Weaver-Sherman,Gas,Physical,Montreal,Canada,45.5017,-73.5673
+911,"Alexander, Robinson and Coleman",Fashion/Apparel,Physical,Montreal,Canada,45.5017,-73.5673
+912,"Greer, Potter and Evans",Restaurant,Physical,Shanghai,China,31.2304,121.4737
+913,Cole LLC,Home Goods,Physical,Toronto,Canada,43.6532,-79.3832
+914,Gonzales Inc,Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+915,Clark Ltd,Travel,Online,Montreal,Canada,45.5017,-73.5673
+916,"Norris, Callahan and Bishop",Restaurant,Physical,Boston,United States,42.3601,-71.0589
+917,Martin-Taylor,Gas,Physical,Edinburgh,United Kingdom,55.9533,-3.1883
+918,Li Inc,Fashion/Apparel,Physical,Abuja,Nigeria,9.0765,7.3986
+919,"Bell, Campbell and Ryan",Grocery,Physical,Moncton,Canada,46.0878,-64.7782
+920,Werner-Carter,Digital Services,Online,Berlin,Germany,52.52,13.405
+921,"Adams, Hodge and Duke",Travel,Physical,Toronto,Canada,43.6532,-79.3832
+922,"Ochoa, Taylor and Brady",Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+923,Sellers-Riddle,Online Retail,Physical,Toronto,Canada,43.6532,-79.3832
+924,"Martinez, Cline and Wright",Restaurant,Physical,Mississauga,Canada,43.589,-79.6441
+925,"Morris, Wright and Bridges",Electronics,Physical,Mississauga,Canada,43.589,-79.6441
+926,Burns-Ray,Online Retail,Online,Miami,United States,25.7617,-80.1918
+927,Burton-Brooks,Electronics,Online,Montreal,Canada,45.5017,-73.5673
+928,Schultz Inc,Gas,Physical,Vancouver,Canada,49.2827,-123.1207
+929,Robertson-Ramirez,Grocery,Physical,Quebec City,Canada,46.8139,-71.208
+930,Gibson-Freeman,Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+931,"Smith, Schroeder and Oconnor",Travel,Online,Osaka,Japan,34.6937,135.5023
+932,"Stanton, Reid and Terry",Home Goods,Physical,Montreal,Canada,45.5017,-73.5673
+933,Flynn Group,Fashion/Apparel,Physical,Surrey,Canada,49.1913,-122.849
+934,Donaldson and Sons,Online Retail,Online,,Unknown,,
+935,Adams-Clayton,Electronics,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+936,Kelley-Anderson,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+937,Kramer-Shannon,Gas,Physical,Surrey,Canada,49.1913,-122.849
+938,Williams Ltd,Streaming/Subscription,Online,Mississauga,Canada,43.589,-79.6441
+939,Smith-Noble,Restaurant,Physical,Mississauga,Canada,43.589,-79.6441
+940,Alexander Inc,Online Retail,Online,Edmonton,Canada,53.5461,-113.4938
+941,Harris-Barker,Grocery,Physical,Seattle,United States,47.6062,-122.3321
+942,Khan LLC,Grocery,Physical,Montreal,Canada,45.5017,-73.5673
+943,Baxter LLC,Online Retail,Online,Winnipeg,Canada,49.8951,-97.1384
+944,Pena LLC,Gas,Physical,Port Harcourt,Nigeria,4.8156,7.0498
+945,Watson Ltd,Digital Services,Online,Shenzhen,China,22.5431,114.0579
+946,Williams Ltd,Home Goods,Online,Quebec City,Canada,46.8139,-71.208
+947,Barber-Fischer,Gas,Physical,Surrey,Canada,49.1913,-122.849
+948,Rios-Padilla,Streaming/Subscription,Online,Port Harcourt,Nigeria,4.8156,7.0498
+949,Lewis Inc,Gas,Physical,Toronto,Canada,43.6532,-79.3832
+950,Wheeler PLC,Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+951,"Wallace, Smith and Cooper",Digital Services,Online,Toronto,Canada,43.6532,-79.3832
+952,Mcneil Group,Travel,Online,Montreal,Canada,45.5017,-73.5673
+953,"Anderson, Jones and Reyes",Digital Services,Online,Quebec City,Canada,46.8139,-71.208
+954,"Shaffer, Garcia and Richardson",Online Retail,Online,Toronto,Canada,43.6532,-79.3832
+955,Taylor-Ayala,Grocery,Physical,Winnipeg,Canada,49.8951,-97.1384
+956,May Ltd,Digital Services,Online,Edmonton,Canada,53.5461,-113.4938
+957,Jones PLC,Online Retail,Online,Montreal,Canada,45.5017,-73.5673
+958,Bishop and Sons,Digital Services,Online,Kyoto,Japan,35.0116,135.7681
+959,Bell-Lewis,Electronics,Online,Toronto,Canada,43.6532,-79.3832
+960,"Hernandez, Jenkins and Parks",Streaming/Subscription,Online,Calgary,Canada,51.0447,-114.0719
+961,Miller Inc,Digital Services,Online,Quebec City,Canada,46.8139,-71.208
+962,Goodwin PLC,Gas,Physical,Moncton,Canada,46.0878,-64.7782
+963,Starbucks,Streaming/Subscription,Online,Toronto,Canada,43.6532,-79.3832
+964,McDonald's,Digital Services,Online,Vancouver,Canada,49.2827,-123.1207
+965,Apple Store,Gas,Physical,New York,United States,40.7128,-74.006
+966,"Cruz, Richmond and Edwards",Streaming/Subscription,Online,Ottawa,Canada,45.4215,-75.6972
+967,Wright Ltd,Digital Services,Online,Calgary,Canada,51.0447,-114.0719
+968,Wright PLC,Restaurant,Physical,Montreal,Canada,45.5017,-73.5673
+969,"Griffith, Mitchell and Pugh",Online Retail,Online,Quebec City,Canada,46.8139,-71.208
+970,Abbott Ltd,Online Retail,Online,Brisbane,Australia,-27.4698,153.0251
+971,Harris-Lawson,Fashion/Apparel,Online,Halifax,Canada,44.6488,-63.5752
+972,Adkins LLC,Home Goods,Online,Seattle,United States,47.6062,-122.3321
+973,"Brown, Hurst and Blevins",Online Retail,Online,Calgary,Canada,51.0447,-114.0719
+974,Cruz-Allen,Restaurant,Physical,Halifax,Canada,44.6488,-63.5752
+975,"Wheeler, Rice and Levine",Digital Services,Online,Berlin,Germany,52.52,13.405
+976,Starbucks,Home Goods,Online,Edmonton,Canada,53.5461,-113.4938
+977,Peck-Anderson,Digital Services,Online,London,United Kingdom,51.5074,-0.1278
+978,"Fisher, Payne and Thompson",Restaurant,Online,Quebec City,Canada,46.8139,-71.208
+979,Best-Townsend,Electronics,Physical,Boston,United States,42.3601,-71.0589
+980,Matthews Inc,Digital Services,Online,Delhi,India,28.7041,77.1025
+981,Lewis-Livingston,Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+982,Hunter-Fuller,Restaurant,Online,Toronto,Canada,43.6532,-79.3832
+983,"Wang, Henderson and Morales",Streaming/Subscription,Online,Shanghai,China,31.2304,121.4737
+984,"Herrera, Jensen and Ramirez",Streaming/Subscription,Online,Edmonton,Canada,53.5461,-113.4938
+985,Miller-Mccall,Home Goods,Online,Edinburgh,United Kingdom,55.9533,-3.1883
+986,Herrera Group,Online Retail,Online,New York,United States,40.7128,-74.006
+987,"Walters, Davenport and Becker",Online Retail,Online,Vancouver,Canada,49.2827,-123.1207
+988,Collins Group,Gas,Physical,Beijing,China,39.9042,116.4074
+989,"Ashley, Allen and Sanchez",Restaurant,Physical,Mumbai,India,19.076,72.8777
+990,Wilson-Salazar,Gas,Physical,Ottawa,Canada,45.4215,-75.6972
+991,McDonald's,Gas,Physical,Quebec City,Canada,46.8139,-71.208
+992,Parker Ltd,Streaming/Subscription,Online,Tokyo,Japan,35.6762,139.6503
+993,"Yang, Wilson and Zimmerman",Online Retail,Physical,Vancouver,Canada,49.2827,-123.1207
+994,"Smith, Crawford and Reed",Restaurant,Physical,Halifax,Canada,44.6488,-63.5752
+995,"Logan, Le and Jackson",Grocery,Physical,Vancouver,Canada,49.2827,-123.1207
+996,IKEA,Gas,Physical,Moncton,Canada,46.0878,-64.7782
+997,Brady LLC,Online Retail,Online,Mumbai,India,19.076,72.8777
+998,Uniqlo,Electronics,Online,Boston,United States,42.3601,-71.0589
+999,"Tanner, Wise and Johnson",Grocery,Physical,Toronto,Canada,43.6532,-79.3832
+1000,Nelson-Brown,Grocery,Physical,Halifax,Canada,44.6488,-63.5752
